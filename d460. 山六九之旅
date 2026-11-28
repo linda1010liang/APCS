@@ -1,0 +1,12 @@
+#d460. 山六九之旅
+n=int(input())
+if n>=0 and n<=5:
+    print("0")
+elif n>=6 and n<=11:
+    print("590")
+elif n>=12 and n<=17:
+    print("790")
+elif n>=18 and n<=59:
+    print("890")
+else:
+    print("399")
