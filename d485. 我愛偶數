@@ -1,0 +1,6 @@
+#d485. 我愛偶數
+a,b=map(int,input().split())
+s=(b-a)//2
+if a%2==0 or b%2==0:
+    s+=1
+print(s)
