@@ -1,0 +1,6 @@
+#d068. 該減肥了！
+n=int(input())
+if n>50:
+    print(n-1)
+else:
+    print(n)
