@@ -1,0 +1,9 @@
+#y024. 最大公因數(GCD)
+##輾轉相除法##
+a,b=map(int,input().split())
+d=a%b    #被除數:a 除數:b  餘數:d
+while d!=0:
+    a=b
+    b=d
+    d=a%b
+print(b)
