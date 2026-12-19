@@ -1,0 +1,27 @@
+#d507. 三角形的判斷
+
+#• 銳角三角形：\(a^2 < b^2 + c^2\)
+#• 直角三角形：\(a^2 = b^2 + c^2\)
+#• 鈍角三角形：\(a^2 > b^2 + c^2\)
+n=list(map(int,input().split()))
+
+###n.sort()  由小到大排列###
+
+if n[0]>n[1] and n[0]>n[2]:
+    a=n[0]
+    b=n[1]
+    c=n[2]
+elif n[1]>n[2] and n[1]>n[0]:
+    a=n[1]
+    b=n[0]
+    c=n[2]
+else:
+    a=n[2]
+    b=n[0]
+    c=n[1]
+if a**2<(b**2+c**2):
+    print("acute triangle")
+elif a**2==(b**2+c**2):
+    print("right triangle")
+else:
+    print("obtuse triangle")
