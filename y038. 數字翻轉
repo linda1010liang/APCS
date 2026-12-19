@@ -1,0 +1,20 @@
+#y038. 數字翻轉
+
+#1
+
+a=list(input())
+a.reverse()
+b=True
+while b:
+        if a[0]=="0":
+            a.pop(0)
+        else:
+            b=False
+            break
+for k in a:
+    print(k,end="")
+
+#2
+a=input()
+b=a[::-1]
+print(int(b))
