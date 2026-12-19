@@ -1,0 +1,25 @@
+#z758. 牛仔(ㄗˇ)很忙
+x,y=map(int,input().split())
+x+=2
+y+=30
+if y>=60:
+    if y%60==0:
+        y=0
+        x+=1
+    else:
+        x+=y//60
+        y=y%60
+
+if x>=24:
+    if x==24:
+        x=0
+    else:    
+        x=x%24
+if y//10<=0 and x//10<=0:
+    print("0{}:0{}".format(x,y))
+elif x//10<=0 and y//10>0:
+        print("0{}:{}".format(x,y))
+elif x//10>0 and y//10<=0:
+    print("{}:0{}".format(x,y))
+else:
+    print("{}:{}".format(x,y))
